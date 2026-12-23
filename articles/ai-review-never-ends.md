@@ -3,7 +3,7 @@ title: "AIのレビューが終わらないので規約を固めたら、もっ�
 emoji: "🔁"
 type: "idea"
 topics: ["ai", "aiエージェント", "コードレビュー", "品質管理"]
-published: false
+published: true
 ---
 
 AIに実装させて、別のAIにレビューさせています。ある時期から、このレビューが終わらなくなりました。
